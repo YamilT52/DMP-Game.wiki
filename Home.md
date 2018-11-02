@@ -1,6 +1,7 @@
 Digital Media Production - Group 4.
 
 Advertised product: Energy Drink.
+
 Medium: Video Game.
 
 (Name of the game)
