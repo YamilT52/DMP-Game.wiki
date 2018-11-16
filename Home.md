@@ -35,11 +35,9 @@ What does each ingredient do?
 Drafts and Prototypes:
 * [Here](https://projects.invisionapp.com/freehand/document/PWpC60P1H) is the start draft made in InVision.
 
-Character animations:
-* Here is the Idle animation
-
-Storyboards:
+Animations:
+* [Here](https://github.com/YamilT52/DMP-Game/tree/master/Animations) is the Idle animation
 
 SWOT Analisys:
-* [Here](https://github.com/YamilT52/DMP-Game/blob/master/SWOT%20Analysis.PNG) is the SWOT Analisys.
+* [Here](https://github.com/YamilT52/DMP-Game/blob/master/Images/SWOT%20Analysis.PNG) is the SWOT Analisys.
 
