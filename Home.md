@@ -40,4 +40,6 @@ Character animations:
 
 Storyboards:
 
+SWOT Analisys:
+* [Here is the SWOT Analisys](https://github.com/YamilT52/DMP-Game/blob/master/SWOT%20Analysis.PNG)
 
