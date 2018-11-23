@@ -36,7 +36,9 @@ Drafts and Prototypes:
 * [Here](https://projects.invisionapp.com/freehand/document/PWpC60P1H) is the start draft made in InVision.
 
 Animations:
-* [Here](https://github.com/YamilT52/DMP-Game/tree/master/Animations) is the Idle animation.
+* [Here](https://github.com/YamilT52/DMP-Game/tree/master/Animations/Idle) is the Idle animation.
+* [Here](https://github.com/YamilT52/DMP-Game/tree/master/Animations/Running) is the Running animation.
+* [Here](https://github.com/YamilT52/DMP-Game/tree/master/Animations/Panther) is the Panther animation.
 
 Storyboards:
 * [Here](https://github.com/YamilT52/DMP-Game/blob/master/Storyboard/Scene%201/Storyboard%20-%20Start%20of%20Game.psd) is Scene 1.
