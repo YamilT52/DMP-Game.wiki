@@ -33,7 +33,7 @@ What does each ingredient do?
 * Grapes: Gives the power to jump higher, this could be used to jump an obstacle, for example, there is a river with a really strong current and if she steps on it she will get swept.
 
 Drafts and Prototypes:
-* [Here](https://projects.invisionapp.com/freehand/document/PWpC60P1H) is the start draft made in InVision.
+* [Here](https://invis.io/2BP9OQH4EMG) is the start draft made in InVision.
 
 Animations:
 * [Here](https://github.com/YamilT52/DMP-Game/tree/master/Animations/Idle) is the Idle animation.
