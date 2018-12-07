@@ -28,7 +28,7 @@ Animations:
 * [Here](https://github.com/YamilT52/DMP-Game/tree/master/Animations/Panther) is the Panther animation.
 
 Storyboards:
-* [Here](https://github.com/YamilT52/DMP-Game/blob/master/Storyboard/Scene%201/Storyboard%20-%20Start%20of%20Game.psd) is the Start of Game scene.
+* [Here](https://github.com/YamilT52/DMP-Game/blob/master/Storyboard/Storyboard%20-%20Start%20of%20Game.png) is the Start of Game scene.
 
 SWOT Analisys:
 * [Here](https://github.com/YamilT52/DMP-Game/blob/master/Images/SWOT%20Analysis.PNG) is the SWOT Analisys.
