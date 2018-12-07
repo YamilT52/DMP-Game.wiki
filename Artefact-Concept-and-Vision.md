@@ -5,11 +5,10 @@ The game will revolve around the scientist finding the ingredients, and when the
 There will be six ingredients:
 
 ![](https://github.com/YamilT52/DMP-Game/blob/master/Images/Wiki%20Tables/Ingredients%20Brief.PNG)
-IMAGE HERE
 
 Each of the ingredients, when made into an energy drink, will have an effect on the player:
 
-IMAGE HERE
+![](https://github.com/YamilT52/DMP-Game/blob/master/Images/Wiki%20Tables/Ingredients%20Detailed.PNG)
 
 The white hair of the scientist will change colour accordingly whenever she consumes one of the energy drinks.
 
