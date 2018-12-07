@@ -35,3 +35,6 @@ SWOT Analisys:
 
 Project Plan Schedule:
 * [Here](https://github.com/YamilT52/DMP-Game/blob/master/Project%20Plan%20-%20Gantt%20Chart/Project%20Plan%20Schedule/Project%20Plan%20Schedule.pdf) is the Project Plan Schedule.
+
+Heuristics Evaluation:
+* [Here](https://github.com/YamilT52/DMP-Game/blob/master/Heuristics%20Evaluation/Heuristics%20Evaluation.pdf) are the heuristics evaluation.
