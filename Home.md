@@ -1,8 +1,6 @@
 ## Welcome
 
-This is the Wiki for the game **Jungle Run**, here is where all the images, documents, files and whatnot are
-
-
+This is the Wiki for the game **Jungle Run**, here is where all the images, documents, files amongst other things.
 
 ### Group 4 Members:
 * Jamie Barnes
