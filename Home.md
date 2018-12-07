@@ -11,9 +11,16 @@ This is the Wiki for the game **Jungle Run**, here is where all the images, docu
 * Thomas Gilchrist
 * Yamil Tarabin
 
+## Directory
 
-Drafts and Prototypes:
-* [Here](https://invis.io/2BP9OQH4EMG) is the start draft made in InVision.
+Low Fidelity Designs:
+* [Here](https://github.com/YamilT52/DMP-Game/tree/master/Images/Low%20Fidelity) are the images of the low fidelity designs.
+
+High Fidelity Designs:
+* [Here](https://github.com/YamilT52/DMP-Game/tree/master/Images/High%20Fidelity) are the images of the high fidelity designs.
+
+Prototypes:
+* [Here](https://invis.io/2BP9OQH4EMG) is the prototype of the start of the game.
 
 Animations:
 * [Here](https://github.com/YamilT52/DMP-Game/tree/master/Animations/Idle) is the Idle animation.
@@ -27,4 +34,4 @@ SWOT Analisys:
 * [Here](https://github.com/YamilT52/DMP-Game/blob/master/Images/SWOT%20Analysis.PNG) is the SWOT Analisys.
 
 Project Plan Schedule:
-* [Here](https://github.com/YamilT52/DMP-Game/blob/master/Project%20Plan%20Schedule.pdf) is the Project Plan Schedule.
+* [Here](https://github.com/YamilT52/DMP-Game/blob/master/Project%20Plan%20-%20Gantt%20Chart/Project%20Plan%20Schedule/Project%20Plan%20Schedule.pdf) is the Project Plan Schedule.
