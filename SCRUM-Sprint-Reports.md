@@ -1,5 +1,4 @@
-# 1st Sprint
-## Date: 18/01/2019
+# 1st Sprint                                  Date: 18/01/2019
 ### SCRUM Master: Yamil Tarabin
 
 **Tasks Set for the Sprint:**
