@@ -2,7 +2,8 @@
 ## Date: 18/01/2019
 ### SCRUM Master: Yamil Tarabin
 
-Tasks Set for the Sprint:
+**Tasks Set for the Sprint:**
+
 1. Main Menu
 2. Working Start Game Button
 3. Working Quit Game Button
