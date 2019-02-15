@@ -1,5 +1,7 @@
 ## Welcome
 
+* [Beta Version](https://t.co/r8d8RoEyM3)
+
 This is the Wiki for the game **Jungle Run**, here is where the group sections will be. This is also the place where you can find all the images, documents, files, among other things that were used in the creation of the reports.
 
 ### Group 4 Members:
@@ -19,7 +21,7 @@ High Fidelity Designs:
 
 Prototypes:
 * [Here](https://invis.io/2BP9OQH4EMG) is the prototype of the start of the game.
-* [Here](https://t.co/r8d8RoEyM3) Is the Beta version created for Week 2.5
+* [Here](https://t.co/r8d8RoEyM3) Is the Beta version download created for Week 2.5
 
 
 
