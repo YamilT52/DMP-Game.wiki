@@ -19,6 +19,8 @@ High Fidelity Designs:
 
 Prototypes:
 * [Here](https://invis.io/2BP9OQH4EMG) is the prototype of the start of the game.
+* [Here](https://t.co/r8d8RoEyM3) Is the Beta version created for Week 2.5
+
 
 
 Animations:
