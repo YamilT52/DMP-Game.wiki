@@ -44,5 +44,5 @@ Heuristics Evaluation:
 
 Sprint Scrum:
 Sprint1: 
-        DMP-Game/Sprint1.docx
+        * [Here] https://github.com/YamilT52/DMP-Game/blob/master/Sprint1.docx
       
