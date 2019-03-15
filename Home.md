@@ -41,3 +41,8 @@ Project Plan Schedule:
 
 Heuristics Evaluation:
 * [Here](https://github.com/YamilT52/DMP-Game/blob/master/Heuristics%20Evaluation/Heuristics%20Evaluation.pdf) are the heuristics evaluation.
+
+Sprint Scrum:
+Sprint1: 
+        DMP-Game/Sprint1.docx
+      
