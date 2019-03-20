@@ -44,13 +44,13 @@ Heuristics Evaluation:
 
 SCRUM Sprint Reports:
 
-* Sprint 1: https://github.com/YamilT52/DMP-Game/blob/master/Sprint1.docx
+* [Sprint 1](https://github.com/YamilT52/DMP-Game/blob/master/Sprint1.docx)
 
-* Sprint 2: https://github.com/YamilT52/DMP-Game/blob/master/Sprint2.docx
+* [Sprint 2:](https://github.com/YamilT52/DMP-Game/blob/master/Sprint2.docx)
 
-* Sprint 3: https://github.com/YamilT52/DMP-Game/blob/master/Sprint3.docx
+* [Sprint 3:](https://github.com/YamilT52/DMP-Game/blob/master/Sprint3.docx)
 
-* Sprint 4: https://github.com/YamilT52/DMP-Game/blob/master/Sprint4.docx
+* [Sprint 4:](https://github.com/YamilT52/DMP-Game/blob/master/Sprint4.docx)
 
 Members Contributions:
 
